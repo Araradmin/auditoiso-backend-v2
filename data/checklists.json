@@ -1,0 +1,58 @@
+{
+  "checklists": [
+    {
+      "name": "ISO 9001 - Default",
+      "standard": "ISO 9001",
+      "version": "1.0",
+      "items": [
+        {
+          "id": "9001-4.1-1",
+          "text": "Se ha definido el alcance del SGC",
+          "weight": 2
+        },
+        {
+          "id": "9001-4.4-1",
+          "text": "Procesos e interacciones documentados",
+          "weight": 2
+        },
+        {
+          "id": "9001-8.1-1",
+          "text": "Planificación y control operacional",
+          "weight": 3
+        },
+        {
+          "id": "9001-9.1-1",
+          "text": "Seguimiento, medición y análisis",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "name": "ISO 14001 - Default",
+      "standard": "ISO 14001",
+      "version": "1.0",
+      "items": [
+        {
+          "id": "14001-4.1-1",
+          "text": "Cuestiones internas y externas SGA",
+          "weight": 2
+        },
+        {
+          "id": "14001-6.1-1",
+          "text": "Aspectos e impactos ambientales",
+          "weight": 3
+        },
+        {
+          "id": "14001-8.1-1",
+          "text": "Controles operacionales definidos",
+          "weight": 2
+        },
+        {
+          "id": "14001-9.1-1",
+          "text": "Evaluación del cumplimiento legal",
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}
