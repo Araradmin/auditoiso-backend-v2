@@ -1,58 +1,105 @@
 {
   "checklists": [
     {
-      "name": "ISO 9001 - Default",
+      "name": "ISO 9001 - Completa",
       "standard": "ISO 9001",
-      "version": "1.0",
+      "version": "2.0",
       "items": [
-        {
-          "id": "9001-4.1-1",
-          "text": "Se ha definido el alcance del SGC",
-          "weight": 2
-        },
-        {
-          "id": "9001-4.4-1",
-          "text": "Procesos e interacciones documentados",
-          "weight": 2
-        },
-        {
-          "id": "9001-8.1-1",
-          "text": "Planificación y control operacional",
-          "weight": 3
-        },
-        {
-          "id": "9001-9.1-1",
-          "text": "Seguimiento, medición y análisis",
-          "weight": 2
-        }
+        { "id": "9001-4.1", "text": "4.1 Comprensión de la organización y su contexto — Se verifica que la organización ha determinado las cuestiones internas y externas pertinentes al propósito y dirección estratégica que afectan su capacidad para lograr los resultados previstos del sistema de gestión de la calidad.", "weight": 1 },
+        { "id": "9001-4.2", "text": "4.2 Comprensión de las necesidades y expectativas de las partes interesadas — Se verifica que la organización ha identificado las partes interesadas pertinentes al sistema de gestión de la calidad y sus requisitos.", "weight": 1 },
+        { "id": "9001-4.3", "text": "4.3 Determinación del alcance del sistema de gestión de la calidad — Se verifica que el alcance del sistema de gestión de la calidad ha sido definido y documentado, considerando los productos, servicios y exclusiones.", "weight": 1 },
+        { "id": "9001-4.4", "text": "4.4 Sistema de gestión de la calidad y sus procesos — Se verifica que la organización ha establecido, implementado, mantenido y mejorado continuamente el sistema de gestión de la calidad, identificando los procesos necesarios y sus interacciones.", "weight": 1 },
+
+        { "id": "9001-5.1.1", "text": "5.1.1 Liderazgo y compromiso con el sistema de gestión de la calidad — Se verifica que la alta dirección demuestra liderazgo y compromiso con el sistema de gestión de la calidad, asegurando su integración en los procesos de negocio.", "weight": 1 },
+        { "id": "9001-5.1.2", "text": "5.1.2 Enfoque al cliente — Se verifica que la alta dirección demuestra liderazgo y compromiso con el enfoque al cliente, asegurando que se determinen y cumplan los requisitos del cliente.", "weight": 1 },
+        { "id": "9001-5.2.1", "text": "5.2.1 Establecimiento de la política de la calidad — Se verifica que la alta dirección ha establecido una política de calidad adecuada al propósito y contexto de la organización.", "weight": 1 },
+        { "id": "9001-5.2.2", "text": "5.2.2 Comunicación de la política de calidad — Se verifica que la política de calidad ha sido comunicada, entendida y aplicada dentro de la organización.", "weight": 1 },
+        { "id": "9001-5.3", "text": "5.3 Roles, responsabilidades y autoridades en la organización — Se verifica que las responsabilidades y autoridades están definidas, comunicadas y comprendidas dentro de la organización.", "weight": 1 },
+
+        { "id": "9001-6.1", "text": "6.1 Acciones para abordar riesgos y oportunidades — Se verifica que la organización ha determinado los riesgos y oportunidades que deben abordarse para asegurar que el sistema de gestión de la calidad alcance los resultados previstos.", "weight": 1 },
+        { "id": "9001-6.2.1", "text": "6.2.1 Objetivos de la calidad y planificación para lograrlos — Se verifica que la organización ha establecido objetivos de calidad medibles y coherentes con la política de la calidad.", "weight": 1 },
+        { "id": "9001-6.2.2", "text": "6.2.2 Planificación de los objetivos — Se verifica que la organización ha determinado qué se hará, qué recursos se requieren, quién será responsable y cuándo se finalizarán los objetivos.", "weight": 1 },
+        { "id": "9001-6.3", "text": "6.3 Planificación de los cambios — Se verifica que la organización planifica los cambios en el sistema de gestión de la calidad de manera controlada.", "weight": 1 },
+
+        { "id": "9001-7.1.1", "text": "7.1.1 Recursos generales — Se verifica que la organización ha determinado y proporcionado los recursos necesarios para establecer, implementar, mantener y mejorar el sistema de gestión de la calidad.", "weight": 1 },
+        { "id": "9001-7.1.2", "text": "7.1.2 Personas — Se verifica que la organización ha determinado y proporcionado las personas necesarias para la operación eficaz de su sistema de gestión de la calidad.", "weight": 1 },
+        { "id": "9001-7.1.3", "text": "7.1.3 Infraestructura — Se verifica que la organización ha determinado, proporcionado y mantenido la infraestructura necesaria para la operación de sus procesos y la conformidad de los productos y servicios.", "weight": 1 },
+        { "id": "9001-7.1.4", "text": "7.1.4 Ambiente para la operación de los procesos — Se verifica que la organización ha determinado y gestionado el ambiente necesario para la operación de sus procesos.", "weight": 1 },
+        { "id": "9001-7.1.5.1", "text": "7.1.5.1 Recursos de seguimiento y medición — Se verifica que la organización ha determinado los recursos necesarios para asegurar resultados válidos y fiables de seguimiento y medición.", "weight": 1 },
+        { "id": "9001-7.1.5.2", "text": "7.1.5.2 Trazabilidad de las mediciones — Se verifica que los equipos de medición se calibran o verifican a intervalos especificados para mantener la trazabilidad metrológica.", "weight": 1 },
+        { "id": "9001-7.1.6", "text": "7.1.6 Conocimientos de la organización — Se verifica que la organización determina el conocimiento necesario para la operación de sus procesos y la conformidad de los productos y servicios.", "weight": 1 },
+
+        { "id": "9001-7.2", "text": "7.2 Competencia — Se verifica que las personas que realizan trabajos que afectan la calidad son competentes con base en la educación, formación o experiencia apropiada.", "weight": 1 },
+        { "id": "9001-7.3", "text": "7.3 Toma de conciencia — Se verifica que las personas son conscientes de la política de calidad, los objetivos pertinentes y su contribución a la eficacia del sistema.", "weight": 1 },
+        { "id": "9001-7.4", "text": "7.4 Comunicación — Se verifica que la organización ha determinado las comunicaciones internas y externas relevantes al sistema de gestión de la calidad.", "weight": 1 },
+        { "id": "9001-7.5.1", "text": "7.5.1 Información documentada — Se verifica que el sistema de gestión de la calidad incluye la información documentada requerida por la norma y la que la organización considere necesaria.", "weight": 1 },
+        { "id": "9001-7.5.2", "text": "7.5.2 Creación y actualización — Se verifica que la información documentada se controla para asegurar que es adecuada y está disponible donde y cuando se necesite.", "weight": 1 },
+        { "id": "9001-7.5.3", "text": "7.5.3 Control de la información documentada — Se verifica que la información documentada está protegida contra pérdida de confidencialidad, uso indebido o pérdida de integridad.", "weight": 1 },
+
+        { "id": "9001-8.1", "text": "8.1 Planificación y control operacional — Se verifica que la organización planifica, implementa y controla los procesos necesarios para cumplir los requisitos y para implementar las acciones determinadas en 6.1.", "weight": 1 },
+        { "id": "9001-8.2.1", "text": "8.2.1 Comunicación con el cliente — Se verifica que la organización mantiene comunicación con los clientes en relación con la información del producto, consultas, contratos y retroalimentación.", "weight": 1 },
+        { "id": "9001-8.2.2", "text": "8.2.2 Determinación de los requisitos — Se verifica que la organización determina los requisitos para los productos y servicios, incluidos los no declarados por el cliente.", "weight": 1 },
+        { "id": "9001-8.2.3", "text": "8.2.3 Revisión de los requisitos — Se verifica que la organización revisa los requisitos del cliente antes de comprometerse a suministrar productos o servicios.", "weight": 1 },
+        { "id": "9001-8.3", "text": "8.3 Diseño y desarrollo de los productos y servicios — Se verifica que la organización planifica y controla el diseño y desarrollo de productos y servicios.", "weight": 1 },
+        { "id": "9001-8.4", "text": "8.4 Control de los procesos, productos y servicios suministrados externamente — Se verifica que la organización asegura que los procesos, productos y servicios externos cumplen con los requisitos.", "weight": 1 },
+        { "id": "9001-8.5", "text": "8.5 Producción y provisión del servicio — Se verifica que la organización controla la producción y prestación del servicio bajo condiciones controladas.", "weight": 1 },
+        { "id": "9001-8.6", "text": "8.6 Liberación de los productos y servicios — Se verifica que la organización implementa las disposiciones planificadas para verificar que los requisitos del producto o servicio han sido cumplidos.", "weight": 1 },
+        { "id": "9001-8.7", "text": "8.7 Control de las salidas no conformes — Se verifica que la organización identifica y controla las salidas que no conforman los requisitos para evitar su uso o entrega no intencionada.", "weight": 1 },
+
+        { "id": "9001-9.1", "text": "9.1 Seguimiento, medición, análisis y evaluación — Se verifica que la organización determina qué necesita hacer seguimiento y medir, y analiza los datos para demostrar la idoneidad y eficacia del sistema de gestión de la calidad.", "weight": 1 },
+        { "id": "9001-9.2", "text": "9.2 Auditoría interna — Se verifica que la organización realiza auditorías internas a intervalos planificados para proporcionar información sobre el sistema de gestión de la calidad.", "weight": 1 },
+        { "id": "9001-9.3", "text": "9.3 Revisión por la dirección — Se verifica que la alta dirección revisa el sistema de gestión de la calidad a intervalos planificados para asegurar su continua idoneidad, adecuación y eficacia.", "weight": 1 },
+
+        { "id": "9001-10.1", "text": "10.1 Generalidades — Se verifica que la organización determina y selecciona oportunidades de mejora e implementa acciones necesarias para cumplir los requisitos del cliente y aumentar la satisfacción del cliente.", "weight": 1 },
+        { "id": "9001-10.2", "text": "10.2 No conformidad y acción correctiva — Se verifica que la organización reacciona ante las no conformidades, las controla, corrige y toma acciones para evitar su recurrencia.", "weight": 1 },
+        { "id": "9001-10.3", "text": "10.3 Mejora continua — Se verifica que la organización mejora continuamente la idoneidad, adecuación y eficacia del sistema de gestión de la calidad.", "weight": 1 }
       ]
     },
     {
-      "name": "ISO 14001 - Default",
+      "name": "ISO 14001 - Completa",
       "standard": "ISO 14001",
-      "version": "1.0",
+      "version": "2.0",
       "items": [
-        {
-          "id": "14001-4.1-1",
-          "text": "Cuestiones internas y externas SGA",
-          "weight": 2
-        },
-        {
-          "id": "14001-6.1-1",
-          "text": "Aspectos e impactos ambientales",
-          "weight": 3
-        },
-        {
-          "id": "14001-8.1-1",
-          "text": "Controles operacionales definidos",
-          "weight": 2
-        },
-        {
-          "id": "14001-9.1-1",
-          "text": "Evaluación del cumplimiento legal",
-          "weight": 2
-        }
+        { "id": "14001-4.1", "text": "4.1 Comprensión de la organización y su contexto — Se verifica que la organización ha determinado las cuestiones internas y externas que afectan su capacidad para lograr los resultados previstos del sistema de gestión ambiental.", "weight": 1 },
+        { "id": "14001-4.2", "text": "4.2 Comprensión de las necesidades y expectativas de las partes interesadas — Se verifica que la organización ha identificado las partes interesadas pertinentes al sistema de gestión ambiental y sus requisitos.", "weight": 1 },
+        { "id": "14001-4.3", "text": "4.3 Determinación del alcance del sistema de gestión ambiental — Se verifica que la organización ha determinado los límites y la aplicabilidad del sistema de gestión ambiental para establecer su alcance.", "weight": 1 },
+        { "id": "14001-4.4", "text": "4.4 Sistema de gestión ambiental — Se verifica que la organización ha establecido, implementado, mantenido y mejorado continuamente un sistema de gestión ambiental, incluidos los procesos necesarios y sus interacciones.", "weight": 1 },
+
+        { "id": "14001-5.1", "text": "5.1 Liderazgo y compromiso — Se verifica que la alta dirección demuestra liderazgo y compromiso con respecto al sistema de gestión ambiental, asegurando la integración de los requisitos en los procesos de negocio.", "weight": 1 },
+        { "id": "14001-5.2", "text": "5.2 Política ambiental — Se verifica que la alta dirección ha establecido una política ambiental apropiada al propósito y contexto de la organización, incluyendo el compromiso con la protección del medio ambiente, el cumplimiento de los requisitos y la mejora continua.", "weight": 1 },
+        { "id": "14001-5.3", "text": "5.3 Roles, responsabilidades y autoridades — Se verifica que las responsabilidades y autoridades para los roles pertinentes se asignan y comunican dentro de la organización.", "weight": 1 },
+
+        { "id": "14001-6.1.1", "text": "6.1.1 Generalidades — Se verifica que la organización ha establecido procesos para determinar riesgos y oportunidades que deben abordarse para lograr los resultados previstos del sistema de gestión ambiental.", "weight": 1 },
+        { "id": "14001-6.1.2", "text": "6.1.2 Aspectos ambientales — Se verifica que la organización ha determinado los aspectos ambientales de sus actividades, productos y servicios que puede controlar o influir, y sus impactos asociados.", "weight": 1 },
+        { "id": "14001-6.1.3", "text": "6.1.3 Requisitos legales y otros requisitos — Se verifica que la organización ha determinado y tiene acceso a los requisitos legales y otros requisitos relacionados con sus aspectos ambientales.", "weight": 1 },
+        { "id": "14001-6.1.4", "text": "6.1.4 Planificación de acciones — Se verifica que la organización planifica acciones para abordar los aspectos ambientales significativos, requisitos legales y otros, así como riesgos y oportunidades.", "weight": 1 },
+        { "id": "14001-6.2.1", "text": "6.2.1 Objetivos ambientales — Se verifica que la organización ha establecido objetivos ambientales coherentes con la política ambiental.", "weight": 1 },
+        { "id": "14001-6.2.2", "text": "6.2.2 Planificación de acciones para lograr los objetivos — Se verifica que la organización ha determinado qué se hará, qué recursos se requieren, quién será responsable, cuándo se completará y cómo se evaluarán los resultados.", "weight": 1 },
+
+        { "id": "14001-7.1", "text": "7.1 Recursos — Se verifica que la organización ha determinado y proporcionado los recursos necesarios para establecer, implementar, mantener y mejorar el sistema de gestión ambiental.", "weight": 1 },
+        { "id": "14001-7.2", "text": "7.2 Competencia — Se verifica que las personas que realizan trabajos que pueden causar impactos ambientales son competentes con base en la educación, formación o experiencia apropiada.", "weight": 1 },
+        { "id": "14001-7.3", "text": "7.3 Toma de conciencia — Se verifica que las personas son conscientes de la política ambiental, los aspectos e impactos significativos y su contribución al sistema de gestión ambiental.", "weight": 1 },
+        { "id": "14001-7.4", "text": "7.4 Comunicación — Se verifica que la organización ha establecido procesos para la comunicación interna y externa pertinente al sistema de gestión ambiental.", "weight": 1 },
+        { "id": "14001-7.5", "text": "7.5 Información documentada — Se verifica que la organización mantiene la información documentada requerida por la norma y aquella que considere necesaria para la eficacia del sistema de gestión ambiental.", "weight": 1 },
+
+        { "id": "14001-8.1", "text": "8.1 Planificación y control operacional — Se verifica que la organización ha establecido, implementado y mantenido los procesos necesarios para cumplir los requisitos del sistema de gestión ambiental y abordar los riesgos y oportunidades.", "weight": 1 },
+        { "id": "14001-8.2", "text": "8.2 Preparación y respuesta ante emergencias — Se verifica que la organización ha establecido, implementado y mantiene procesos para prepararse y responder a potenciales situaciones de emergencia.", "weight": 1 },
+
+        { "id": "14001-9.1.1", "text": "9.1.1 Seguimiento, medición, análisis y evaluación — Se verifica que la organización hace seguimiento, mide y evalúa el desempeño ambiental y la eficacia del sistema de gestión ambiental.", "weight": 1 },
+        { "id": "14001-9.1.2", "text": "9.1.2 Evaluación del cumplimiento — Se verifica que la organización evalúa el cumplimiento de sus requisitos legales y otros requisitos.", "weight": 1 },
+        { "id": "14001-9.2.1", "text": "9.2.1 Auditoría interna — Se verifica que la organización realiza auditorías internas a intervalos planificados para proporcionar información sobre el sistema de gestión ambiental.", "weight": 1 },
+        { "id": "14001-9.3", "text": "9.3 Revisión por la dirección — Se verifica que la alta dirección revisa el sistema de gestión ambiental para asegurar su continua idoneidad, adecuación y eficacia.", "weight": 1 },
+
+        { "id": "14001-10.1", "text": "10.1 Generalidades — Se verifica que la organización determina oportunidades de mejora e implementa acciones necesarias para lograr los resultados previstos del sistema de gestión ambiental.", "weight": 1 },
+        { "id": "14001-10.2", "text": "10.2 No conformidad y acción correctiva — Se verifica que la organización reacciona ante las no conformidades, las corrige y toma acciones para evitar su recurrencia.", "weight": 1 },
+        { "id": "14001-10.3", "text": "10.3 Mejora continua — Se verifica que la organización mejora continuamente la idoneidad, adecuación y eficacia del sistema de gestión ambiental para mejorar el desempeño ambiental.", "weight": 1 }
       ]
+    },
+    {
+      "name": "Personalizada",
+      "standard": "Custom",
+      "version": "1.0",
+      "items": []
     }
   ]
 }
